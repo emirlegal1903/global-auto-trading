@@ -17,3 +17,16 @@ document.getElementById('contact-form').addEventListener('submit', event => {
   const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\nInterest: ${data.get('interest')}\n\n${data.get('message')}`);
   window.location.href = `mailto:YOUR_EMAIL@example.com?subject=${subject}&body=${body}`;
 });
+
+// Vehicle catalog quote buttons prefill the inquiry form.
+document.querySelectorAll('.vehicle-quote').forEach(button => {
+  button.addEventListener('click', () => {
+    const vehicle = button.dataset.vehicle;
+    const message = document.getElementById('inquiry-message');
+    const interest = document.querySelector('#contact-form select[name="interest"]');
+    if (interest) interest.value = 'Vehicle sourcing';
+    if (message) message.value = `I am interested in sourcing a ${vehicle}. Please contact me with options, availability, and a quotation.`;
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    if (message) window.setTimeout(() => message.focus(), 500);
+  });
+});

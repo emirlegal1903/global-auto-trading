@@ -54,21 +54,46 @@
       </div>
     </section>
 
-    <section class="feature section wrap" id="inventory">
+    <section class="inventory section" id="inventory">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">03 / VEHICLE CATALOG</div><h2>Explore your next <em>drive.</em></h2></div>
+          <p>Browse the vehicle categories we can help source across international markets. Every request is confirmed individually.</p>
+        </div>
+        <div class="inventory-note"><span class="inventory-note-mark">GAT</span><span>VEHICLE SOURCING CATEGORIES <b>·</b> Availability and pricing confirmed on request</span></div>
+        <div class="inventory-grid">
+          <article class="vehicle-card">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=85" alt="Premium luxury sedan" loading="lazy"><span class="vehicle-tag">LUXURY</span></div>
+            <div class="vehicle-info"><div class="vehicle-meta"><span>01 / EXECUTIVE</span><span>ON REQUEST</span></div><h3>Luxury Sedans</h3><p>Refined comfort, premium finishes, and executive-class options sourced to your specifications.</p><button class="vehicle-quote" type="button" data-vehicle="Luxury Sedan">Request a quote <span>↗</span></button></div>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85" alt="Premium sport utility vehicle" loading="lazy"><span class="vehicle-tag">VERSATILE</span></div>
+            <div class="vehicle-info"><div class="vehicle-meta"><span>02 / SUV</span><span>ON REQUEST</span></div><h3>Premium SUVs</h3><p>Versatile premium vehicles for family, business, and long-distance travel requirements.</p><button class="vehicle-quote" type="button" data-vehicle="Premium SUV">Request a quote <span>↗</span></button></div>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Luxury sports coupe" loading="lazy"><span class="vehicle-tag">PERFORMANCE</span></div>
+            <div class="vehicle-info"><div class="vehicle-meta"><span>03 / PERFORMANCE</span><span>ON REQUEST</span></div><h3>Sports &amp; Performance</h3><p>Distinctive performance-focused vehicles for drivers looking for something exceptional.</p><button class="vehicle-quote" type="button" data-vehicle="Sports or Performance Car">Request a quote <span>↗</span></button></div>
+          </article>
+        </div>
+        <p class="inventory-disclaimer">The vehicles shown represent sourcing categories, not confirmed available inventory. Specifications, availability, and pricing are subject to confirmation.</p>
+      </div>
+    </section>
+
+    <section class="feature section wrap" id="inventory-feature">
       <div class="feature-photo"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1400&q=85" alt="Luxury performance car" loading="lazy"><div class="photo-label">THE RIGHT CAR. THE RIGHT CONNECTION.</div></div>
-      <div class="feature-copy"><div class="section-kicker">03 / YOUR NEXT MOVE</div><p class="eyebrow gold">A WORLD OF CHOICE</p><h2>Find the car<br>that moves <em>you.</em></h2><p>Searching for a particular make, model, specification, or market? Share your requirements and our team can discuss the possibilities with you.</p><a class="btn btn-outline" href="#contact">Make an inquiry <span>↗</span></a></div>
+      <div class="feature-copy"><div class="section-kicker">04 / YOUR NEXT MOVE</div><p class="eyebrow gold">A WORLD OF CHOICE</p><h2>Find the car<br>that moves <em>you.</em></h2><p>Searching for a particular make, model, specification, or market? Share your requirements and our team can discuss the possibilities with you.</p><a class="btn btn-outline" href="#contact">Make an inquiry <span>↗</span></a></div>
     </section>
 
     <section class="statement"><div class="wrap"><p class="eyebrow gold">GLOBAL AUTO TRADING</p><h2>Wherever the road leads,<br><em>let's make it happen.</em></h2><a class="btn btn-gold" href="#contact">Connect with our team <span>↗</span></a></div></section>
 
     <section class="contact section wrap" id="contact">
-      <div class="section-kicker">04 / GET IN TOUCH</div>
+      <div class="section-kicker">05 / GET IN TOUCH</div>
       <div class="contact-layout"><div><h2>Let's talk<br><em>automotive.</em></h2><p class="contact-lead">Have a vehicle in mind, want to explore a trade, or simply have a question? Send us a message.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></div><div class="contact-detail"><span>WHATSAPP</span><a href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noreferrer">Message our team ↗</a></div></div>
         <form class="contact-form" id="contact-form">
           <label>Your name<input name="name" placeholder="Full name" required></label>
           <label>Email address<input name="email" type="email" placeholder="name@example.com" required></label>
           <label>I'm interested in<select name="interest"><option>Vehicle sourcing</option><option>Import & Export</option><option>Buying a vehicle</option><option>Selling a vehicle</option><option>Other inquiry</option></select></label>
-          <label>How can we help?<textarea name="message" rows="4" placeholder="Tell us a little about what you're looking for..." required></textarea></label>
+          <label>How can we help?<textarea id="inquiry-message" name="message" rows="4" placeholder="Tell us a little about what you're looking for..." required></textarea></label>
           <button class="btn btn-gold" type="submit">Prepare inquiry <span>↗</span></button><p class="form-note" id="form-note">This demo form opens your email app. Add your business email before publishing.</p>
         </form></div>
     </section>
